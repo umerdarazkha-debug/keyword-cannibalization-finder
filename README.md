@@ -164,6 +164,10 @@ It lists queries and pages separately, so you cannot see which page showed for w
 **Does it work with exports from other SEO tools?**
 Any CSV with a query, a page, clicks and impressions on each row can be read. Rank trackers that report one URL per keyword will not show cannibalization, because the second page is already missing from the data.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. If you'd like me to check how ChatGPT, Gemini, Perplexity and Google AI Overviews describe your business, see the [AI Search Visibility Audit](https://umerdarazkha-debug.github.io/#audit).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
